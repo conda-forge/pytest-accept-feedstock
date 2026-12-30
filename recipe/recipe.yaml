@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.3"
+  version: "0.3.2"
 
 package:
   name: pytest-accept
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pytest-accept/pytest_accept-${{ version }}.tar.gz
-  sha256: c747d92ef0bcac0dc20e46f3dfb73b8e9aee970de11b98985868560ca508d06e
+  sha256: da8eca6bcdd83e04354c58bcf761dcb3ca9dc4017243c5601763828bfe90985d
 
 build:
   number: 0
